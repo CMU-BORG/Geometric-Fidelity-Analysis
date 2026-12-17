@@ -1,0 +1,626 @@
+{
+"Summary": {
+  "MicroManagerVersion": "2.0.1 20220611",
+  "MetadataVersion": "12.0.0",
+  "ChannelGroup": "",
+  "ChNames": [
+    "Default"
+  ],
+  "AxisOrder": [
+    "channel",
+    "time",
+    "z",
+    "position"
+  ],
+  "TimeFirst": false,
+  "SlicesFirst": true,
+  "Width": 0,
+  "Height": 0,
+  "UserData": {}
+},
+"FrameKey-0-0-0": {
+  "UUID": "5a9b3876-5b04-421c-a7ef-19f4628d18e1",
+  "Camera": "PM Cam",
+  "Binning": 1,
+  "ROI": "0-0-1200-1200",
+  "BitDepth": 16,
+  "ElapsedTime-ms": 4963.72,
+  "ImageNumber": 59,
+  "ReceivedTime": "2026-09-14 17:13:15.766 -0400",
+  "PixelSizeUm": 11.0,
+  "PixelSizeAffine": "1.0;0.0;0.0;0.0;1.0;0.0",
+  "PositionName": "Default",
+  "XPositionUm": 0.0,
+  "YPositionUm": 0.0,
+  "ZPositionUm": 0.0,
+  "PM Cam-AcquisitionMethod": "Callbacks",
+  "PM Cam-ActualInterval-ms": "0.0000",
+  "PM Cam-Binning": "1x1",
+  "PM Cam-CCDTemperature": "-14.9900",
+  "PM Cam-CCDTemperatureSetPoint": "-15.0000",
+  "PM Cam-ChipName": "GS144BSI",
+  "PM Cam-CircularBufferAutoSize": "ON",
+  "PM Cam-CircularBufferEnabled": "ON",
+  "PM Cam-CircularBufferFrameCount": "20",
+  "PM Cam-CircularBufferFrameRecovery": "OFF",
+  "PM Cam-ClearCycles": "2",
+  "PM Cam-ClearMode": "Pre-Exposure",
+  "PM Cam-Color": "OFF",
+  "PM Cam-Description": "PVCAM API device adapter",
+  "PM Cam-DiskStreamingCoreSkipRatio": "1:100",
+  "PM Cam-DiskStreamingEnabled": "No",
+  "PM Cam-DiskStreamingPath": "",
+  "PM Cam-ExposeOutMode": "First Row",
+  "PM Cam-Exposure": "10.0000",
+  "PM Cam-FTCapable": "No",
+  "PM Cam-FanSpeedSetpoint": "High",
+  "PM Cam-FirmwareVersion": "19.24",
+  "PM Cam-FullWellCapacity": "62000",
+  "PM Cam-Gain": "1-HDR",
+  "PM Cam-MetadataEnabled": "No",
+  "PM Cam-Name": "PMUSBCam00",
+  "PM Cam-Offset": "100",
+  "PM Cam-PMode": "Normal",
+  "PM Cam-PP  0 DESPECKLE BRIGHT LOW": "DESPECKLE BRIGHT LOW",
+  "PM Cam-PP  1   ENABLED": "Yes",
+  "PM Cam-PP  1   THRESHOLD": "125",
+  "PM Cam-PP  1 DESPECKLE BRIGHT HIGH": "DESPECKLE BRIGHT HIGH",
+  "PM Cam-PP  2   ENABLED": "Yes",
+  "PM Cam-PP  2   MIN ADU AFFECTED": "200",
+  "PM Cam-PP  2   THRESHOLD": "125",
+  "PM Cam-PP  2 DESPECKLE DARK LOW": "DESPECKLE DARK LOW",
+  "PM Cam-PP  3   ENABLED": "Yes",
+  "PM Cam-PP  3   THRESHOLD": "80",
+  "PM Cam-PP  3 DESPECKLE DARK HIGH": "DESPECKLE DARK HIGH",
+  "PM Cam-PP  4   ENABLED": "Yes",
+  "PM Cam-PP  4   MIN ADU AFFECTED": "200",
+  "PM Cam-PP  4   THRESHOLD": "75",
+  "PM Cam-PP  5 Reset": "No",
+  "PM Cam-PVCAM Adapter Version": "1.3.64",
+  "PM Cam-PVCAM Version": "3.8.3",
+  "PM Cam-PixelType": "16bit",
+  "PM Cam-Port": "CMOS",
+  "PM Cam-PreampDelay": "0",
+  "PM Cam-PreampOffLimit": "10000",
+  "PM Cam-ReadoutRate": "100MHz 16bit",
+  "PM Cam-SMARTStreamingEnabled": "No",
+  "PM Cam-SMARTStreamingValues[ms]": "10.000;20.000;30.000;40.000",
+  "PM Cam-SerialNumber": "A17H203011",
+  "PM Cam-ShutterCloseDelay": "0",
+  "PM Cam-ShutterMode": "Pre-Exposure",
+  "PM Cam-ShutterOpenDelay": "0",
+  "PM Cam-Timing-ClearingTimeNs": "49344000.0000",
+  "PM Cam-Timing-ExposureTimeNs": "9992000.0000",
+  "PM Cam-Timing-PostTriggerDelayNs": "49344000.0000",
+  "PM Cam-Timing-PreTriggerDelayNs": "24672000.0000",
+  "PM Cam-Timing-ReadoutTimeNs": "24672000.0000",
+  "PM Cam-TransposeCorrection": "0",
+  "PM Cam-TransposeMirrorX": "0",
+  "PM Cam-TransposeMirrorY": "0",
+  "PM Cam-TransposeXY": "0",
+  "PM Cam-Trigger Timeout (secs)": "10",
+  "PM Cam-Trigger-Expose Out-Mux": "1",
+  "PM Cam-TriggerMode": "Internal Trigger",
+  "PM Cam-X-dimension": "1200",
+  "PM Cam-Y-dimension": "1200",
+  "DObjective-Description": "Demo objective turret driver",
+  "DObjective-HubID": "",
+  "DObjective-Label": "1.0X Lens",
+  "DObjective-Name": "DObjective",
+  "DObjective-State": "0",
+  "DObjective-Trigger": "-",
+  "Tube Lens-Freely variable or fixed magnification": "Variable",
+  "Tube Lens-High Position Magnification": "12.0000",
+  "Tube Lens-HubID": "",
+  "Tube Lens-Zoom": "1.0000",
+  "Core-AutoFocus": "",
+  "Core-AutoShutter": "1",
+  "Core-Camera": "PM Cam",
+  "Core-ChannelGroup": "",
+  "Core-Focus": "",
+  "Core-Galvo": "",
+  "Core-ImageProcessor": "",
+  "Core-Initialize": "1",
+  "Core-SLM": "",
+  "Core-Shutter": "",
+  "Core-TimeoutMs": "5000",
+  "Core-XYStage": "",
+  "ScopeDataKeys": [
+    "PM Cam-AcquisitionMethod",
+    "PM Cam-ActualInterval-ms",
+    "PM Cam-Binning",
+    "PM Cam-CCDTemperature",
+    "PM Cam-CCDTemperatureSetPoint",
+    "PM Cam-ChipName",
+    "PM Cam-CircularBufferAutoSize",
+    "PM Cam-CircularBufferEnabled",
+    "PM Cam-CircularBufferFrameCount",
+    "PM Cam-CircularBufferFrameRecovery",
+    "PM Cam-ClearCycles",
+    "PM Cam-ClearMode",
+    "PM Cam-Color",
+    "PM Cam-Description",
+    "PM Cam-DiskStreamingCoreSkipRatio",
+    "PM Cam-DiskStreamingEnabled",
+    "PM Cam-DiskStreamingPath",
+    "PM Cam-ExposeOutMode",
+    "PM Cam-Exposure",
+    "PM Cam-FTCapable",
+    "PM Cam-FanSpeedSetpoint",
+    "PM Cam-FirmwareVersion",
+    "PM Cam-FullWellCapacity",
+    "PM Cam-Gain",
+    "PM Cam-MetadataEnabled",
+    "PM Cam-Name",
+    "PM Cam-Offset",
+    "PM Cam-PMode",
+    "PM Cam-PP  0 DESPECKLE BRIGHT LOW",
+    "PM Cam-PP  1   ENABLED",
+    "PM Cam-PP  1   THRESHOLD",
+    "PM Cam-PP  1 DESPECKLE BRIGHT HIGH",
+    "PM Cam-PP  2   ENABLED",
+    "PM Cam-PP  2   MIN ADU AFFECTED",
+    "PM Cam-PP  2   THRESHOLD",
+    "PM Cam-PP  2 DESPECKLE DARK LOW",
+    "PM Cam-PP  3   ENABLED",
+    "PM Cam-PP  3   THRESHOLD",
+    "PM Cam-PP  3 DESPECKLE DARK HIGH",
+    "PM Cam-PP  4   ENABLED",
+    "PM Cam-PP  4   MIN ADU AFFECTED",
+    "PM Cam-PP  4   THRESHOLD",
+    "PM Cam-PP  5 Reset",
+    "PM Cam-PVCAM Adapter Version",
+    "PM Cam-PVCAM Version",
+    "PM Cam-PixelType",
+    "PM Cam-Port",
+    "PM Cam-PreampDelay",
+    "PM Cam-PreampOffLimit",
+    "PM Cam-ReadoutRate",
+    "PM Cam-SMARTStreamingEnabled",
+    "PM Cam-SMARTStreamingValues[ms]",
+    "PM Cam-SerialNumber",
+    "PM Cam-ShutterCloseDelay",
+    "PM Cam-ShutterMode",
+    "PM Cam-ShutterOpenDelay",
+    "PM Cam-Timing-ClearingTimeNs",
+    "PM Cam-Timing-ExposureTimeNs",
+    "PM Cam-Timing-PostTriggerDelayNs",
+    "PM Cam-Timing-PreTriggerDelayNs",
+    "PM Cam-Timing-ReadoutTimeNs",
+    "PM Cam-TransposeCorrection",
+    "PM Cam-TransposeMirrorX",
+    "PM Cam-TransposeMirrorY",
+    "PM Cam-TransposeXY",
+    "PM Cam-Trigger Timeout (secs)",
+    "PM Cam-Trigger-Expose Out-Mux",
+    "PM Cam-TriggerMode",
+    "PM Cam-X-dimension",
+    "PM Cam-Y-dimension",
+    "DObjective-Description",
+    "DObjective-HubID",
+    "DObjective-Label",
+    "DObjective-Name",
+    "DObjective-State",
+    "DObjective-Trigger",
+    "Tube Lens-Freely variable or fixed magnification",
+    "Tube Lens-High Position Magnification",
+    "Tube Lens-HubID",
+    "Tube Lens-Zoom",
+    "Core-AutoFocus",
+    "Core-AutoShutter",
+    "Core-Camera",
+    "Core-ChannelGroup",
+    "Core-Focus",
+    "Core-Galvo",
+    "Core-ImageProcessor",
+    "Core-Initialize",
+    "Core-SLM",
+    "Core-Shutter",
+    "Core-TimeoutMs",
+    "Core-XYStage"
+  ],
+  "UserData": {
+    "Core-AutoFocus": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "Core-AutoShutter": {
+      "type": "STRING",
+      "scalar": "1"
+    },
+    "Core-Camera": {
+      "type": "STRING",
+      "scalar": "PM Cam"
+    },
+    "Core-ChannelGroup": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "Core-Focus": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "Core-Galvo": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "Core-ImageProcessor": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "Core-Initialize": {
+      "type": "STRING",
+      "scalar": "1"
+    },
+    "Core-SLM": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "Core-Shutter": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "Core-TimeoutMs": {
+      "type": "STRING",
+      "scalar": "5000"
+    },
+    "Core-XYStage": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "DObjective-Description": {
+      "type": "STRING",
+      "scalar": "Demo objective turret driver"
+    },
+    "DObjective-HubID": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "DObjective-Label": {
+      "type": "STRING",
+      "scalar": "1.0X Lens"
+    },
+    "DObjective-Name": {
+      "type": "STRING",
+      "scalar": "DObjective"
+    },
+    "DObjective-State": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "DObjective-Trigger": {
+      "type": "STRING",
+      "scalar": "-"
+    },
+    "PM Cam-AcquisitionMethod": {
+      "type": "STRING",
+      "scalar": "Callbacks"
+    },
+    "PM Cam-ActualInterval-ms": {
+      "type": "STRING",
+      "scalar": "0.0000"
+    },
+    "PM Cam-Binning": {
+      "type": "STRING",
+      "scalar": "1x1"
+    },
+    "PM Cam-CCDTemperature": {
+      "type": "STRING",
+      "scalar": "-14.9900"
+    },
+    "PM Cam-CCDTemperatureSetPoint": {
+      "type": "STRING",
+      "scalar": "-15.0000"
+    },
+    "PM Cam-ChipName": {
+      "type": "STRING",
+      "scalar": "GS144BSI"
+    },
+    "PM Cam-CircularBufferAutoSize": {
+      "type": "STRING",
+      "scalar": "ON"
+    },
+    "PM Cam-CircularBufferEnabled": {
+      "type": "STRING",
+      "scalar": "ON"
+    },
+    "PM Cam-CircularBufferFrameCount": {
+      "type": "STRING",
+      "scalar": "20"
+    },
+    "PM Cam-CircularBufferFrameRecovery": {
+      "type": "STRING",
+      "scalar": "OFF"
+    },
+    "PM Cam-ClearCycles": {
+      "type": "STRING",
+      "scalar": "2"
+    },
+    "PM Cam-ClearMode": {
+      "type": "STRING",
+      "scalar": "Pre-Exposure"
+    },
+    "PM Cam-Color": {
+      "type": "STRING",
+      "scalar": "OFF"
+    },
+    "PM Cam-Description": {
+      "type": "STRING",
+      "scalar": "PVCAM API device adapter"
+    },
+    "PM Cam-DiskStreamingCoreSkipRatio": {
+      "type": "STRING",
+      "scalar": "1:100"
+    },
+    "PM Cam-DiskStreamingEnabled": {
+      "type": "STRING",
+      "scalar": "No"
+    },
+    "PM Cam-DiskStreamingPath": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "PM Cam-ExposeOutMode": {
+      "type": "STRING",
+      "scalar": "First Row"
+    },
+    "PM Cam-Exposure": {
+      "type": "STRING",
+      "scalar": "10.0000"
+    },
+    "PM Cam-FTCapable": {
+      "type": "STRING",
+      "scalar": "No"
+    },
+    "PM Cam-FanSpeedSetpoint": {
+      "type": "STRING",
+      "scalar": "High"
+    },
+    "PM Cam-FirmwareVersion": {
+      "type": "STRING",
+      "scalar": "19.24"
+    },
+    "PM Cam-FullWellCapacity": {
+      "type": "STRING",
+      "scalar": "62000"
+    },
+    "PM Cam-Gain": {
+      "type": "STRING",
+      "scalar": "1-HDR"
+    },
+    "PM Cam-MetadataEnabled": {
+      "type": "STRING",
+      "scalar": "No"
+    },
+    "PM Cam-Name": {
+      "type": "STRING",
+      "scalar": "PMUSBCam00"
+    },
+    "PM Cam-Offset": {
+      "type": "STRING",
+      "scalar": "100"
+    },
+    "PM Cam-PMode": {
+      "type": "STRING",
+      "scalar": "Normal"
+    },
+    "PM Cam-PP  0 DESPECKLE BRIGHT LOW": {
+      "type": "STRING",
+      "scalar": "DESPECKLE BRIGHT LOW"
+    },
+    "PM Cam-PP  1   ENABLED": {
+      "type": "STRING",
+      "scalar": "Yes"
+    },
+    "PM Cam-PP  1   THRESHOLD": {
+      "type": "STRING",
+      "scalar": "125"
+    },
+    "PM Cam-PP  1 DESPECKLE BRIGHT HIGH": {
+      "type": "STRING",
+      "scalar": "DESPECKLE BRIGHT HIGH"
+    },
+    "PM Cam-PP  2   ENABLED": {
+      "type": "STRING",
+      "scalar": "Yes"
+    },
+    "PM Cam-PP  2   MIN ADU AFFECTED": {
+      "type": "STRING",
+      "scalar": "200"
+    },
+    "PM Cam-PP  2   THRESHOLD": {
+      "type": "STRING",
+      "scalar": "125"
+    },
+    "PM Cam-PP  2 DESPECKLE DARK LOW": {
+      "type": "STRING",
+      "scalar": "DESPECKLE DARK LOW"
+    },
+    "PM Cam-PP  3   ENABLED": {
+      "type": "STRING",
+      "scalar": "Yes"
+    },
+    "PM Cam-PP  3   THRESHOLD": {
+      "type": "STRING",
+      "scalar": "80"
+    },
+    "PM Cam-PP  3 DESPECKLE DARK HIGH": {
+      "type": "STRING",
+      "scalar": "DESPECKLE DARK HIGH"
+    },
+    "PM Cam-PP  4   ENABLED": {
+      "type": "STRING",
+      "scalar": "Yes"
+    },
+    "PM Cam-PP  4   MIN ADU AFFECTED": {
+      "type": "STRING",
+      "scalar": "200"
+    },
+    "PM Cam-PP  4   THRESHOLD": {
+      "type": "STRING",
+      "scalar": "75"
+    },
+    "PM Cam-PP  5 Reset": {
+      "type": "STRING",
+      "scalar": "No"
+    },
+    "PM Cam-PVCAM Adapter Version": {
+      "type": "STRING",
+      "scalar": "1.3.64"
+    },
+    "PM Cam-PVCAM Version": {
+      "type": "STRING",
+      "scalar": "3.8.3"
+    },
+    "PM Cam-PixelType": {
+      "type": "STRING",
+      "scalar": "16bit"
+    },
+    "PM Cam-Port": {
+      "type": "STRING",
+      "scalar": "CMOS"
+    },
+    "PM Cam-PreampDelay": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "PM Cam-PreampOffLimit": {
+      "type": "STRING",
+      "scalar": "10000"
+    },
+    "PM Cam-ReadoutRate": {
+      "type": "STRING",
+      "scalar": "100MHz 16bit"
+    },
+    "PM Cam-SMARTStreamingEnabled": {
+      "type": "STRING",
+      "scalar": "No"
+    },
+    "PM Cam-SMARTStreamingValues[ms]": {
+      "type": "STRING",
+      "scalar": "10.000;20.000;30.000;40.000"
+    },
+    "PM Cam-SerialNumber": {
+      "type": "STRING",
+      "scalar": "A17H203011"
+    },
+    "PM Cam-ShutterCloseDelay": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "PM Cam-ShutterMode": {
+      "type": "STRING",
+      "scalar": "Pre-Exposure"
+    },
+    "PM Cam-ShutterOpenDelay": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "PM Cam-StartTime-ms": {
+      "type": "STRING",
+      "scalar": "842721037548.31"
+    },
+    "PM Cam-Timing-ClearingTimeNs": {
+      "type": "STRING",
+      "scalar": "49344000.0000"
+    },
+    "PM Cam-Timing-ExposureTimeNs": {
+      "type": "STRING",
+      "scalar": "9992000.0000"
+    },
+    "PM Cam-Timing-PostTriggerDelayNs": {
+      "type": "STRING",
+      "scalar": "49344000.0000"
+    },
+    "PM Cam-Timing-PreTriggerDelayNs": {
+      "type": "STRING",
+      "scalar": "24672000.0000"
+    },
+    "PM Cam-Timing-ReadoutTimeNs": {
+      "type": "STRING",
+      "scalar": "24672000.0000"
+    },
+    "PM Cam-TransposeCorrection": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "PM Cam-TransposeMirrorX": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "PM Cam-TransposeMirrorY": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "PM Cam-TransposeXY": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "PM Cam-Trigger Timeout (secs)": {
+      "type": "STRING",
+      "scalar": "10"
+    },
+    "PM Cam-Trigger-Expose Out-Mux": {
+      "type": "STRING",
+      "scalar": "1"
+    },
+    "PM Cam-TriggerMode": {
+      "type": "STRING",
+      "scalar": "Internal Trigger"
+    },
+    "PM Cam-X-dimension": {
+      "type": "STRING",
+      "scalar": "1200"
+    },
+    "PM Cam-Y-dimension": {
+      "type": "STRING",
+      "scalar": "1200"
+    },
+    "PVCAM-CameraHandle": {
+      "type": "STRING",
+      "scalar": "0"
+    },
+    "PVCAM-FrameNr": {
+      "type": "STRING",
+      "scalar": "1880"
+    },
+    "PVCAM-ReadoutTime": {
+      "type": "STRING",
+      "scalar": "3"
+    },
+    "PVCAM-TimeStamp": {
+      "type": "STRING",
+      "scalar": "1581787"
+    },
+    "PVCAM-TimeStampBOF": {
+      "type": "STRING",
+      "scalar": "1581784"
+    },
+    "TimeReceivedByCore": {
+      "type": "STRING",
+      "scalar": "2026-09-14 17:13:15.727257"
+    },
+    "TimeStampMsec": {
+      "type": "STRING",
+      "scalar": "842721195727.26"
+    },
+    "Tube Lens-Freely variable or fixed magnification": {
+      "type": "STRING",
+      "scalar": "Variable"
+    },
+    "Tube Lens-High Position Magnification": {
+      "type": "STRING",
+      "scalar": "12.0000"
+    },
+    "Tube Lens-HubID": {
+      "type": "STRING",
+      "scalar": ""
+    },
+    "Tube Lens-Zoom": {
+      "type": "STRING",
+      "scalar": "1.0000"
+    }
+  },
+  "FileName": "Alginate_09_14_26_0.73X_v001_MMStack_Pos0.ome.tif"
+}
+}
