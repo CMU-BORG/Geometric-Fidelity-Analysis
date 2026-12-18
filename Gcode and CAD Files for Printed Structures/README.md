@@ -8,37 +8,35 @@ This folder contains relevant CAD files and sliced Gcode files for all printed s
 
 ```bash
 
-├── Gcode and CAD Files for Printed Structures
-│   │   
-│   ├──README.md
-│   │   
-│   ├──Characteristic Material Parts
-│   │   
-│   │   ├──gcode
-│   │   │   ├──Alginate.gcode
-│   │   │   ├──Collagen.gcode
-│   │   │   ├──Fiber.gcode
-│   │   │   └──PDMS.gcode
-│   │   │
-│   │   └──CAD
-│           ├──Characteristic Part (15mm x 2mm).step
-│           └──PDMS Characteristic Part (30mm x 4mm).step
+├──README.md
+│   
+├──Characteristic Material Parts
+│   
+│   ├──gcode
+│   │   ├──Alginate.gcode
+│   │   ├──Collagen.gcode
+│   │   ├──Fiber.gcode
+│   │   └──PDMS.gcode
+│   │
+│   └──CAD
+│        ├──Characteristic Part (15mm x 2mm).step
+│        └──PDMS Characteristic Part (30mm x 4mm).step
 │      
-│   ├──Multi-material Demonstrations
+├──Multi-material Demonstrations
+│   
+│   ├──gcode
+│   │   ├──collagenPuzzle.gcode
+│   │   ├──pdmsPuzzleM.gcode
+│   │   ├──alginatePuzzle.gcode
+│   │   ├──collagenInterlockRing.gcode
+│   │   ├──pdmsSkeleton.gcode
+│   │   └──myotendinousJunctionAnalog.gcode
 │   │   
-│   │   ├──gcode
-│   │   │   ├──collagenPuzzle.gcode
-│   │   │   ├──pdmsPuzzleM.gcode
-│   │   │   ├──alginatePuzzle.gcode
-│   │   │   ├──collagenInterlockRing.gcode
-│   │   │   ├──pdmsSkeleton.gcode
-│   │   │   └──myotendinousJunctionAnalog.gcode
-│   │   │   
-│   │   └──CAD
-│           ├──Puzzle Assembly.step
-│           ├──collagenInterlockRing.SLDASM
-│           ├──pdmsSkeleton.SLDASM
-│           └──myotendinousJunctionAnalog.step
+│   └──CAD
+        ├──Puzzle Assembly.step
+        ├──collagenInterlockRing.SLDASM
+        ├──pdmsSkeleton.SLDASM
+        └──myotendinousJunctionAnalog.step
 
 ```
 

@@ -62,6 +62,7 @@ For reproducibility, download and extract the repository locally before running 
 │   │
 │   ├── ExperimentalData
 │   │
+│   │   ├── DataInventory.xlsx
 │   │   ├── CAD
 │   │   │   ├── matrix.png
 │   │   │   └── swoop.png
