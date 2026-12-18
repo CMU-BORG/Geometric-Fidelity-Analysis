@@ -6,6 +6,8 @@ This folder contains relevant CAD files and sliced Gcode files for all printed s
 
 ## 📂 Repository Structure
 
+```bash
+
 ├── Gcode and CAD Files for Printed Structures
 │   │   
 │   ├──README.md
@@ -37,6 +39,8 @@ This folder contains relevant CAD files and sliced Gcode files for all printed s
 │           ├──collagenInterlockRing.SLDASM
 │           ├──pdmsSkeleton.SLDASM
 │           └──myotendinousJunctionAnalog.step
+
+```
 
 
 ## Notes on CAD files
